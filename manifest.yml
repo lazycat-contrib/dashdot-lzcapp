@@ -12,8 +12,8 @@ application:
 services:
   dash:
     # mauricenino/dashdot:5.9.2
-    # upstream: mauricenino/dashdot:6.3.4
-    image: registry.lazycat.cloud/czyt/mauricenino/dashdot:4fb12bebf77e3d13
+    # upstream: mauricenino/dashdot:7.0.0
+    image: registry.lazycat.cloud/czyt/mauricenino/dashdot:323d00063af30f4f
     environment:
       - >-
         {{ printf "DASHDOT_WIDGET_LIST=%s" .U.widget_list }}
