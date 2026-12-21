@@ -1,5 +1,5 @@
 package: cloud.lazycat.app.dashdot
-version: 7.0.0
+version: 8.0.0
 name: Dashdot
 description: "一个现代的服务器仪表盘"
 min_os_version: 1.5.0
